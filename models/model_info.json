@@ -1,0 +1,52 @@
+{
+  "regression": {
+    "model": "SVR",
+    "features": [
+      "Make",
+      "Type",
+      "Year",
+      "Origin",
+      "Color",
+      "Options",
+      "Engine_Size",
+      "Fuel_Type",
+      "Gear_Type",
+      "Mileage",
+      "Region"
+    ],
+    "test_MAE": 13006.089889625746,
+    "test_R2": 0.8049430543225016
+  },
+  "classification_gear_type": {
+    "model": "Random Forest",
+    "features": [
+      "Make",
+      "Type",
+      "Year",
+      "Origin",
+      "Options",
+      "Engine_Size",
+      "Fuel_Type",
+      "Mileage",
+      "Price",
+      "Negotiable"
+    ],
+    "test_macro_F1": 0.890832170738834
+  },
+  "classification_options": {
+    "model": "Random Forest",
+    "features": [
+      "Make",
+      "Type",
+      "Year",
+      "Origin",
+      "Engine_Size",
+      "Fuel_Type",
+      "Gear_Type",
+      "Mileage",
+      "Price",
+      "Negotiable"
+    ],
+    "test_macro_F1": 0.5850764075784062
+  }
+}
