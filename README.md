@@ -59,7 +59,7 @@ curl -X POST http://localhost:5000/predict/price -H "Content-Type: application/j
 ```
 
 ### Note on the model files
-The model files are saved with joblib's xz compression to stay under GitHub's web-upload size limit; `joblib.load` reads them as usual.
+The notebook saves the models with joblib's xz compression to keep them small; `joblib.load` reads them as usual.
 The Options classifier (not used by the API) is split into two parts. Rebuild it before loading:
 ```bash
 cat models/best_classifier_options.joblib.part0 models/best_classifier_options.joblib.part1 > models/best_classifier_options.joblib
